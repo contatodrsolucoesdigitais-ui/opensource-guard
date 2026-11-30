@@ -1,0 +1,13 @@
+name: OpenSource Guard
+description: Explainable open-source project health checks
+branding:
+  icon: shield
+  color: green
+inputs:
+  fail-under:
+    description: Fail the workflow when the score is below this number (0 disables the threshold)
+    required: false
+    default: '0'
+runs:
+  using: node20
+  main: dist/index.js

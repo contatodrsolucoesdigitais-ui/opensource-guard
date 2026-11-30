@@ -1,0 +1,20 @@
+{
+  "name": "opensource-guard",
+  "version": "0.1.0",
+  "description": "Explainable open-source project health checks for local development and GitHub Actions.",
+  "type": "module",
+  "bin": { "opensource-guard": "dist/index.js" },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "action.yml", "README.md", "LICENSE", "SECURITY.md"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.js",
+    "check": "npm run build && npm test",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["open-source", "github-action", "security", "dependencies", "maintainers", "ci"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.6.0" }
+}
